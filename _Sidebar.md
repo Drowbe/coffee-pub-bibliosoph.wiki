@@ -1,19 +1,20 @@
 ### Getting started
 - [Home](Home)
+- [Known issues](known-issues)
+
+### User guides
+- [Authoring injuries](userguide-authoring-injuries)
+- [Getting started](userguide-getting-started)
+
+### API
+- [Bursts](api-bursts)
 
 ### Architecture
-- [Core](architecture-bibliosoph)
-- [Injuries](architecture-injuries)
-- [Outcomes](architecture-outcomes)
-- [Inspiration](architecture-inspiration)
-- [Toasts](architecture-toasts)
+- [Bibliosoph](architecture-bibliosoph)
 - [Encounters](architecture-encounters)
+- [Injuries](architecture-injuries)
+- [Inspiration](architecture-inspiration)
+- [Investigation](architecture-investigation)
 - [Messages](architecture-messages)
-
-### Content contracts
-- [Injury](spec-injury-schema)
-- [Outcome](spec-outcome-schema)
-- [Inspiration](spec-inspiration-schema)
-
-### Elsewhere
-- [Blacksmith wiki](https://github.com/Drowbe/coffee-pub-blacksmith/wiki)
+- [Outcomes](architecture-outcomes)
+- [Toasts](architecture-toasts)
