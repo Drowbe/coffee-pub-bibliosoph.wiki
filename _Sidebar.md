@@ -3,14 +3,14 @@
 - [Known issues](known-issues)
 
 ### User guides
-- [Authoring injuries](userguide-authoring-injuries)
-- [userguide-encounters](userguide-encounters)
 - [Getting started](userguide-getting-started)
-- [userguide-injuries](userguide-injuries)
-- [userguide-inspiration](userguide-inspiration)
-- [userguide-investigation](userguide-investigation)
-- [userguide-messages](userguide-messages)
-- [userguide-outcomes](userguide-outcomes)
+- [Messages](userguide-messages)
+- [Injuries](userguide-injuries)
+- [Authoring injuries](userguide-authoring-injuries)
+- [Outcomes](userguide-outcomes)
+- [Inspiration](userguide-inspiration)
+- [Investigation](userguide-investigation)
+- [Encounters](userguide-encounters)
 - [Settings](userguide-settings)
 
 ### API
@@ -18,10 +18,10 @@
 
 ### Architecture
 - [Bibliosoph](architecture-bibliosoph)
-- [architecture-encounters](architecture-encounters)
-- [architecture-injuries](architecture-injuries)
-- [architecture-inspiration](architecture-inspiration)
-- [architecture-investigation](architecture-investigation)
-- [architecture-messages](architecture-messages)
-- [architecture-outcomes](architecture-outcomes)
+- [Encounters](architecture-encounters)
+- [Injuries](architecture-injuries)
+- [Inspiration](architecture-inspiration)
+- [Investigation](architecture-investigation)
+- [Messages](architecture-messages)
+- [Outcomes](architecture-outcomes)
 - [Toasts](architecture-toasts)
